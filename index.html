@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Bliss Coffee</title>
+</head>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: #f5f2ed;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #4b2e2e;
+}
+.logo{
+    color: white;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+nav a:hover{
+    color: #ffcc80
+}
+.hero{
+    height: 90vh;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREYAYiu7FlGFsgswyQh5OqYiu7LutxMT75cfBrvrlEzA&s=10);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+.hero-text{
+    width: 500px;
+    color: white;
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 10px;
+}
+.hero h1{
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+.hero p{
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.hero button{
+    padding: 14px 30px;
+    background: #d2691e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero button:hover{
+    background: #a0522d;
+}
+.menu{
+    padding: 30px;
+    text-align: center;
+}
+.menu h2{
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #4b2e2e;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.card{
+    width: 300px;
+    overflow: hidden;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgbs(0,0,0,0.15);
+    transition: 0.3s;
+}
+.card:hover{
+    transform: translateY(-10px);
+}
+.card img{
+    width: 100%;
+    height:220px;
+    object-fit: cover;
+}
+.card h3{
+    margin: 15px;
+}
+.card p{
+    padding: 0 15px 20px;
+}
+.card button{
+    margin-bottom: 20px;
+    padding: 10px 25px;
+    background: #4b2e2e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+footer{
+    background: #4b2e2e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+@media(max-width:768px){
+
+nav{
+
+flex-direction:column;
+
+gap:20px;
+}
+
+.hero{
+
+padding:30px;
+
+justify-content:center;
+
+text-align:center;
+}
+
+.hero-text{
+
+width:100%;
+}
+
+.hero h1{
+
+font-size:38px;
+}
+
+}
+
+</style>
+<body>
+    <header>
+        <nav>
+            <h2 class="logo">☕ Bean Bliss</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Fresh Coffee Every Morning</h1>
+            <p>
+                Experience premium coffee crafted with passion.
+                Fresh beans, rich aroma, and unforgettable taste.
+            </p>
+            <button>Order Now</button>
+        </div>
+    </section>
+    <section class="menu">
+        <h2>Our Special Coffee</h2>
+        <div class="cards">
+            <div class="card">
+                <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNYU_yJzhO7U-QRvfYdP7Vuph7thFqvmcqANTJDS9dIw&s=10"/>
+                <h3>Cappuccino</h3>
+                <p>Rich espresso with steamed milk foam.</p>
+                <button>$5.99</button>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE9IvO-Ck9ONhIuy0iugNgs1k9dAV4f6CraSBJYe6Zdg&s=10"/>
+                <h3>Latte</h3>
+                <p>Smooth espresso blended with creamy milk.</p>
+                <button>$6.49</button>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTinVrIqv2kc9FpdGIhxOrGHVoKLxye3Ibhf3Ld4gcgYQ&s=10"/>
+                <h3>Mocha</h3>
+                <p>Chocolate flavored coffee for sweet lovers.</p>
+                <button>$6.99</button>
+            </div>
+        </div>
+    </section>
+    <footer><p>© 2026 Bean Bliss Coffee Shop</p></footer>
+</body>
+</html>
